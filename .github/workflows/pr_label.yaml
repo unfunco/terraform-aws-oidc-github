@@ -1,7 +1,7 @@
 name: PR / Label
 
 on:
-  pull_request_target: { }
+  pull_request: { }
 
 permissions:
   contents: read
@@ -9,6 +9,8 @@ permissions:
 jobs:
   triage:
     name: Triage
+    # Fork PRs get a read-only token, so they can't be labelled.
+    if: github.event.pull_request.head.repo.full_name == github.repository
     permissions:
       contents: read
       issues: write
