@@ -9,7 +9,7 @@ workflows:
     '.github/workflows/security.yaml':
         - 'actions/checkout@v7.0.1'
         - 'aquasecurity/tfsec-sarif-action@v0.1.4'
-        - 'github/codeql-action@v4.39.6'
+        - 'github/codeql-action@v4.39.7'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -21,8 +21,8 @@ dependencies:
         commit: 'sha1-21ded20e8ca120cd9d3d6ab04ef746477542a608'
         owner_id: 12783832
         repo_id: 307649955
-    'github/codeql-action@v4.39.6':
-        ref: 'v4.39.6'
-        commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
