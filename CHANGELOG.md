@@ -3,6 +3,48 @@
 Notable changes to this project are documented in this changelog.  
 This project adheres to the [semantic versioning] specification.
 
+## [3.1.1](https://github.com/unfunco/terraform-aws-oidc-github/compare/v3.1.0...v3.1.1) (2027-01-01)
+
+
+### 📚 Documentation
+
+* Add a multi-account example ([#141](https://github.com/unfunco/terraform-aws-oidc-github/issues/141)) ([6172d7e](https://github.com/unfunco/terraform-aws-oidc-github/commit/6172d7e91b2f3ef70551324dd0eca9d7e2904cbc))
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#147](https://github.com/unfunco/terraform-aws-oidc-github/issues/147)) ([695db77](https://github.com/unfunco/terraform-aws-oidc-github/commit/695db77a5666aabb31df9f3fbfd05ea8a96cf6cc))
+* Lock GitHub Actions workflow dependencies ([#137](https://github.com/unfunco/terraform-aws-oidc-github/issues/137)) ([41ea1f0](https://github.com/unfunco/terraform-aws-oidc-github/commit/41ea1f0d6238c9c365b0d09b6cfe7cb5b1c24d8a))
+* Standardise Dependabot configuration ([#151](https://github.com/unfunco/terraform-aws-oidc-github/issues/151)) ([7e15d6e](https://github.com/unfunco/terraform-aws-oidc-github/commit/7e15d6ef54bb752f7bf2bc904e3c8dea02081a0f))
+* Use the shared PR labelling workflow ([#138](https://github.com/unfunco/terraform-aws-oidc-github/issues/138)) ([a08cc03](https://github.com/unfunco/terraform-aws-oidc-github/commit/a08cc039c4a6458e587ce16b918b56e534acea3e))
+
+
+### 🧹 Miscellaneous
+
+* Adopt Meta v0.4.1 workflows ([#140](https://github.com/unfunco/terraform-aws-oidc-github/issues/140)) ([e7d3db8](https://github.com/unfunco/terraform-aws-oidc-github/commit/e7d3db88b0966fb738245121c687d2fc0395c055))
+* Bump github/codeql-action from 4.39.3 to 4.39.5 ([#145](https://github.com/unfunco/terraform-aws-oidc-github/issues/145)) ([a0a8f67](https://github.com/unfunco/terraform-aws-oidc-github/commit/a0a8f67c263103e88f9b5e4016c937708c91baea))
+* Bump github/codeql-action from 4.39.5 to 4.39.6 ([#148](https://github.com/unfunco/terraform-aws-oidc-github/issues/148)) ([9dd4cc0](https://github.com/unfunco/terraform-aws-oidc-github/commit/9dd4cc0f154241b6cf07b4bc1b6326f05c370dc5))
+* Bump github/codeql-action from 4.39.6 to 4.39.7 ([#149](https://github.com/unfunco/terraform-aws-oidc-github/issues/149)) ([4c683e4](https://github.com/unfunco/terraform-aws-oidc-github/commit/4c683e40c0bcc9d6867072efde4de7c704b4b189))
+* Replace Dependabot reviewers with CODEOWNERS ([#143](https://github.com/unfunco/terraform-aws-oidc-github/issues/143)) ([5d24024](https://github.com/unfunco/terraform-aws-oidc-github/commit/5d24024bfbfd01cc774e473417001b762a82c014))
+* Standardise changelog emoji sections ([#144](https://github.com/unfunco/terraform-aws-oidc-github/issues/144)) ([2990fc6](https://github.com/unfunco/terraform-aws-oidc-github/commit/2990fc6e2c8922c4b835ed92dd3f6dfddd0cec7b))
+* Update hashicorp/aws requirement from ~&gt; 6.0.0 to ~&gt; 6.75.0 in /examples/basic ([#152](https://github.com/unfunco/terraform-aws-oidc-github/issues/152)) ([5642542](https://github.com/unfunco/terraform-aws-oidc-github/commit/56425425982050cf5b0d12922841d0d5f9ea885a))
+* Update hashicorp/aws requirement from ~&gt; 6.0.0 to ~&gt; 6.75.0 in /examples/multi-account ([#155](https://github.com/unfunco/terraform-aws-oidc-github/issues/155)) ([cc9a48c](https://github.com/unfunco/terraform-aws-oidc-github/commit/cc9a48c8741475cfa78ec935e4af97376faa1391))
+* Update hashicorp/aws requirement from ~&gt; 6.0.0 to ~&gt; 6.75.0 in /examples/multiple-roles ([#157](https://github.com/unfunco/terraform-aws-oidc-github/issues/157)) ([9a7d5b0](https://github.com/unfunco/terraform-aws-oidc-github/commit/9a7d5b053127b611fd0bf96f55a226b1f82afb0e))
+* Update hashicorp/aws requirement in /examples/basic ([5642542](https://github.com/unfunco/terraform-aws-oidc-github/commit/56425425982050cf5b0d12922841d0d5f9ea885a))
+* Update hashicorp/aws requirement in /examples/multi-account ([cc9a48c](https://github.com/unfunco/terraform-aws-oidc-github/commit/cc9a48c8741475cfa78ec935e4af97376faa1391))
+* Update hashicorp/aws requirement in /examples/multiple-roles ([9a7d5b0](https://github.com/unfunco/terraform-aws-oidc-github/commit/9a7d5b053127b611fd0bf96f55a226b1f82afb0e))
+* Update hashicorp/tls requirement from ~&gt; 4.0.0 to ~&gt; 4.4.2 in /examples/basic ([#153](https://github.com/unfunco/terraform-aws-oidc-github/issues/153)) ([cdb560a](https://github.com/unfunco/terraform-aws-oidc-github/commit/cdb560a0fd5869f45c07ef09f7d73f0803836d9d))
+* Update hashicorp/tls requirement from ~&gt; 4.0.0 to ~&gt; 4.4.2 in /examples/multi-account ([#154](https://github.com/unfunco/terraform-aws-oidc-github/issues/154)) ([5d79e2e](https://github.com/unfunco/terraform-aws-oidc-github/commit/5d79e2e91d5e9e0029b3d4a1a15603142c078a4a))
+* Update hashicorp/tls requirement from ~&gt; 4.0.0 to ~&gt; 4.4.2 in /examples/multiple-roles ([#156](https://github.com/unfunco/terraform-aws-oidc-github/issues/156)) ([8cab5b0](https://github.com/unfunco/terraform-aws-oidc-github/commit/8cab5b0aaff3194f98ee1e9890a33b117ef4f9c1))
+* Update hashicorp/tls requirement in /examples/basic ([cdb560a](https://github.com/unfunco/terraform-aws-oidc-github/commit/cdb560a0fd5869f45c07ef09f7d73f0803836d9d))
+* Update hashicorp/tls requirement in /examples/multi-account ([5d79e2e](https://github.com/unfunco/terraform-aws-oidc-github/commit/5d79e2e91d5e9e0029b3d4a1a15603142c078a4a))
+* Update hashicorp/tls requirement in /examples/multiple-roles ([8cab5b0](https://github.com/unfunco/terraform-aws-oidc-github/commit/8cab5b0aaff3194f98ee1e9890a33b117ef4f9c1))
+* Upgrade installed Terraform to 1.16.4 ([#134](https://github.com/unfunco/terraform-aws-oidc-github/issues/134)) ([4be06dc](https://github.com/unfunco/terraform-aws-oidc-github/commit/4be06dcc472c8b352f73a7f77f5155ce13a71683))
+* Upgrade Terraform to v1.17.1 ([#139](https://github.com/unfunco/terraform-aws-oidc-github/issues/139)) ([f21b87b](https://github.com/unfunco/terraform-aws-oidc-github/commit/f21b87b157f7b87c899747f099cd2807acae8e0d))
+* Upgrade Terraform to v1.17.2 ([#142](https://github.com/unfunco/terraform-aws-oidc-github/issues/142)) ([2fd70f5](https://github.com/unfunco/terraform-aws-oidc-github/commit/2fd70f5cd81f85388a3f6c4031d2a3a6c8730165))
+* Upgrade Terraform to v1.17.3 ([#146](https://github.com/unfunco/terraform-aws-oidc-github/issues/146)) ([852c2e5](https://github.com/unfunco/terraform-aws-oidc-github/commit/852c2e50febebedc3160fba60b42b27080c8f8cc))
+* Upgrade unfunco/meta workflows to v0.4.2 ([#150](https://github.com/unfunco/terraform-aws-oidc-github/issues/150)) ([ee1a68a](https://github.com/unfunco/terraform-aws-oidc-github/commit/ee1a68a62bdb01b5fe7b307491053977658c796b))
+
 ## [3.1.0](https://github.com/unfunco/terraform-aws-oidc-github/compare/v3.0.1...v3.1.0) (2026-09-28)
 
 
